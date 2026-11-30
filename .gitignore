@@ -1,0 +1,11 @@
+# Backend (Maven / Java)
+backend/target/
+*.log
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Environment / Secrets
+.env
+*.local
